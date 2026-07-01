@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ماشین‌حساب</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="section">
+      <h2>ماشین‌حساب ساده</h2>
+      <input id="num1" type="number" placeholder="عدد اول" />
+      <input id="num2" type="number" placeholder="عدد دوم" />
+      <select id="operation">
+        <option value="add">جمع</option>
+        <option value="subtract">تفریق</option>
+        <option value="multiply">ضرب</option>
+        <option value="divide">تقسیم</option>
+      </select>
+      <button onclick="calculate()">محاسبه</button>
+      <p id="result">نتیجه: -</p>
+      <br />
+      <a href="../index.html">بازگشت به صفحه اصلی</a>
+    </section>
+  </main>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
